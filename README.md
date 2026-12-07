@@ -4,4 +4,4 @@
 
 ## 1.Workflows
 
-To create a github actions workflow called '/github/workflow'
+To create a github actions workflow called '.github/workflow'
