@@ -1,0 +1,18 @@
+name: Hello Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print greeting
+        run: echo "Hello Dosto"
+
+      - name: Print current date
+        run: date
+
+      - name: Print working directory
+        run: pwd
