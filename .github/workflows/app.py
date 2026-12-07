@@ -1,4 +1,4 @@
-#This is code from github actions
+#This is code from github actions to practice github actions
 from fastapi import FastAPI
 
 # Create FastAPI application
